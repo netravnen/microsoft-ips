@@ -1,7 +1,6 @@
 *.o365weve.com
 amp.azure.net
 appsforoffice.microsoft.com
-auth.gfx.ms
 c1.microsoft.com
 dgps.support.microsoft.com
 docs.microsoft.com

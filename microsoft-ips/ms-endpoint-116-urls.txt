@@ -1,3 +1,2 @@
 account.live.com
-auth.gfx.ms
 login.live.com
